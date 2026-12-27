@@ -37,3 +37,13 @@
 | **[NutriTrack](https://github.com)** | End-to-end desktop Nutrition Tracking & Diet Analysis app with relational database integration. | `Python` `Pandas` `MySQL` `Matplotlib` |
 | **[Travel Recommendation System](https://github.com)** | Smart recommender covering 100 Indian destinations, scoring top matches based on travel season. | `Python` `Pandas` `MySQL` |
 
+---
+
+<div align="center">
+
+### ✨ Thank you for visiting! ✨
+*Feel free to explore my repositories, drop a ⭐ if you like something, or connect with me!*
+
+</div>
+
+
